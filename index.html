@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Patio Pools, Inc. — Tampa's Custom Pool Builder Since 1989</title>
+<meta name="description" content="Tampa's trusted custom pool builder since 1989. Inground pools, spas, outdoor kitchens. 1,000+ Tampa Bay backyards transformed. Book a design consult today." />
+<meta property="og:title" content="Patio Pools, Inc. — Tampa's Custom Pool Builder Since 1989" />
+<meta property="og:description" content="Custom inground pools, spas, outdoor kitchens. Trusted by 1,000+ Tampa Bay families." />
+<meta property="og:image" content="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?w=1600&auto=format&fit=crop" />
+<meta property="og:type" content="website" />
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ocean: '#0a3d4a',
+          'ocean-deep': '#062a33',
+          palm: '#3f7a5f',
+          sand: '#efe7d4',
+          'sand-soft': '#f7f2e6',
+          sun: '#f4b740',
+        },
+        fontFamily: {
+          display: ['Fraunces', 'serif'],
+          body: ['Inter', 'sans-serif'],
+        },
+      }
+    }
+  }
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', sans-serif; color: #0a3d4a; background: #fff; }
+  .font-display { font-family: 'Fraunces', serif; letter-spacing: -0.02em; }
+  .hero-overlay {
+    background: linear-gradient(180deg, rgba(6,42,51,0.55) 0%, rgba(6,42,51,0.35) 40%, rgba(6,42,51,0.75) 100%);
+  }
+  .btn-sun { background: #f4b740; color: #0a3d4a; transition: all .2s; }
+  .btn-sun:hover { background: #e9a821; transform: translateY(-1px); }
+  .btn-ghost { border: 1.5px solid rgba(255,255,255,0.7); color: #fff; transition: all .2s; }
+  .btn-ghost:hover { background: rgba(255,255,255,0.12); }
+  .card-shadow { box-shadow: 0 8px 30px rgba(10,61,74,0.08); }
+  .gallery-card { transition: transform .35s ease; overflow: hidden; }
+  .gallery-card:hover img { transform: scale(1.05); }
+  .gallery-card img { transition: transform .6s ease; }
+  .step-num {
+    background: #0a3d4a; color: #f4b740; font-family: 'Fraunces', serif; font-weight: 600;
+  }
+  input, select { font-family: 'Inter', sans-serif; }
+  .form-input {
+    background: #fff; border: 1.5px solid #d8d0bd; color: #0a3d4a;
+    border-radius: 0.5rem; padding: 0.875rem 1rem; width: 100%; font-size: 1rem;
+    transition: border-color .15s;
+  }
+  .form-input:focus { outline: none; border-color: #0a3d4a; }
+  .pill { background: #efe7d4; color: #0a3d4a; }
+  .mobile-cta { box-shadow: 0 -4px 20px rgba(10,61,74,0.15); }
+  @media (max-width: 768px) { .desktop-only { display: none !important; } }
+  @media (min-width: 769px) { .mobile-only { display: none !important; } }
+</style>
+</head>
+<body class="bg-white">
+
+<!-- Sticky header -->
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-sand">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 py-3 flex items-center justify-between">
+    <a href="#top" class="flex items-center gap-2">
+      <div class="w-9 h-9 rounded-full bg-ocean flex items-center justify-center">
+        <span class="text-sun font-display font-bold text-lg">P</span>
+      </div>
+      <div class="leading-tight">
+        <div class="font-display font-semibold text-ocean text-lg">Patio Pools</div>
+        <div class="text-[10px] uppercase tracking-widest text-palm">Tampa · since 1989</div>
+      </div>
+    </a>
+    <div class="flex items-center gap-3 md:gap-5">
+      <a href="tel:+18139620374" class="hidden md:flex items-center gap-2 text-ocean font-medium hover:text-palm">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h2.28a1 1 0 01.95.68l1.5 4.5a1 1 0 01-.5 1.2L7.6 10.6a11 11 0 005.8 5.8l1.22-1.62a1 1 0 011.2-.5l4.5 1.5a1 1 0 01.68.95V19a2 2 0 01-2 2A16 16 0 013 5z"/></svg>
+        (813) 962-0374
+      </a>
+      <a href="#consult" class="btn-sun px-4 md:px-5 py-2.5 rounded-full font-semibold text-sm md:text-base">Book a design consult</a>
+    </div>
+  </div>
+</header>
+
+<!-- Hero -->
+<section id="top" class="relative h-[88vh] min-h-[600px] w-full overflow-hidden">
+  <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?w=1600&auto=format&fit=crop" alt="Luxury Tampa custom pool with palms" class="absolute inset-0 w-full h-full object-cover" />
+  <div class="absolute inset-0 hero-overlay"></div>
+  <div class="relative z-10 max-w-7xl mx-auto px-5 md:px-8 h-full flex flex-col justify-end pb-20 md:pb-28">
+    <div class="max-w-3xl">
+      <div class="inline-flex items-center gap-2 bg-white/15 backdrop-blur border border-white/25 text-white text-xs md:text-sm px-4 py-1.5 rounded-full mb-5">
+        <span class="w-1.5 h-1.5 bg-sun rounded-full"></span>
+        Tampa's custom pool builder since 1989
+      </div>
+      <h1 class="font-display font-semibold text-white text-5xl md:text-7xl leading-[1.05] mb-5">
+        Your backyard,<br/>transformed.
+      </h1>
+      <p class="text-white/85 text-lg md:text-xl max-w-2xl mb-8 leading-relaxed">
+        Custom inground pools, spas, and outdoor living spaces designed and built for Tampa Bay. From first sketch to first swim — handled.
+      </p>
+      <div class="flex flex-wrap gap-3">
+        <a href="#consult" class="btn-sun px-7 py-4 rounded-full font-semibold text-base md:text-lg">Design my dream pool</a>
+        <a href="#gallery" class="btn-ghost px-7 py-4 rounded-full font-semibold text-base md:text-lg">See our work</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Stat strip -->
+<section class="bg-ocean text-white py-8 md:py-10">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
+    <div>
+      <div class="font-display text-3xl md:text-4xl font-semibold text-sun">1,000+</div>
+      <div class="text-sm md:text-base text-white/75 mt-1">Tampa Bay families trusted us</div>
+    </div>
+    <div>
+      <div class="font-display text-3xl md:text-4xl font-semibold text-sun">30+</div>
+      <div class="text-sm md:text-base text-white/75 mt-1">Years building in Tampa</div>
+    </div>
+    <div>
+      <div class="font-display text-3xl md:text-4xl font-semibold text-sun">4.1 ★</div>
+      <div class="text-sm md:text-base text-white/75 mt-1">157+ verified Google reviews</div>
+    </div>
+    <div>
+      <div class="font-display text-3xl md:text-4xl font-semibold text-sun">1-Yr</div>
+      <div class="text-sm md:text-base text-white/75 mt-1">Care plan on every build</div>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section id="gallery" class="py-20 md:py-28 bg-sand-soft">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="flex flex-col md:flex-row md:items-end md:justify-between mb-10 md:mb-14 gap-4">
+      <div>
+        <div class="text-palm text-xs uppercase tracking-[0.2em] mb-3">Our work</div>
+        <h2 class="font-display text-4xl md:text-5xl font-semibold text-ocean leading-tight max-w-2xl">A pool for every backyard, every dream.</h2>
+      </div>
+      <p class="text-ocean/70 text-base md:text-lg max-w-md">From modern geometric to tropical lagoon — every Patio Pools build is custom-designed around your space and the way you live.</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6">
+      <!-- 1 -->
+      <div class="gallery-card rounded-2xl card-shadow bg-white">
+        <div class="aspect-[4/3] overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1602002418082-a4443e081dd1?w=1600&auto=format&fit=crop" alt="Modern geometric pool" class="w-full h-full object-cover" />
+        </div>
+        <div class="p-5">
+          <div class="text-xs uppercase tracking-widest text-palm mb-1">Style</div>
+          <div class="font-display text-xl font-semibold text-ocean">Modern Geometric</div>
+        </div>
+      </div>
+      <!-- 2 -->
+      <div class="gallery-card rounded-2xl card-shadow bg-white">
+        <div class="aspect-[4/3] overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=1600&auto=format&fit=crop" alt="Tropical lagoon pool" class="w-full h-full object-cover" />
+        </div>
+        <div class="p-5">
+          <div class="text-xs uppercase tracking-widest text-palm mb-1">Style</div>
+          <div class="font-display text-xl font-semibold text-ocean">Tropical Lagoon</div>
+        </div>
+      </div>
+      <!-- 3 -->
+      <div class="gallery-card rounded-2xl card-shadow bg-white">
+        <div class="aspect-[4/3] overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1572331165267-854da2b10ccc?w=1600&auto=format&fit=crop" alt="Spa pool combo" class="w-full h-full object-cover" />
+        </div>
+        <div class="p-5">
+          <div class="text-xs uppercase tracking-widest text-palm mb-1">Style</div>
+          <div class="font-display text-xl font-semibold text-ocean">Spa-Pool Combo</div>
+        </div>
+      </div>
+      <!-- 4 -->
+      <div class="gallery-card rounded-2xl card-shadow bg-white">
+        <div class="aspect-[4/3] overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=1600&auto=format&fit=crop" alt="Infinity edge pool" class="w-full h-full object-cover" />
+        </div>
+        <div class="p-5">
+          <div class="text-xs uppercase tracking-widest text-palm mb-1">Style</div>
+          <div class="font-display text-xl font-semibold text-ocean">Infinity Edge</div>
+        </div>
+      </div>
+      <!-- 5 -->
+      <div class="gallery-card rounded-2xl card-shadow bg-white">
+        <div class="aspect-[4/3] overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1519302959554-a75be0afc82a?w=1600&auto=format&fit=crop" alt="Family resort pool" class="w-full h-full object-cover" />
+        </div>
+        <div class="p-5">
+          <div class="text-xs uppercase tracking-widest text-palm mb-1">Style</div>
+          <div class="font-display text-xl font-semibold text-ocean">Family Resort</div>
+        </div>
+      </div>
+      <!-- 6 -->
+      <div class="gallery-card rounded-2xl card-shadow bg-white">
+        <div class="aspect-[4/3] overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1601370690183-1c7796ecec48?w=1600&auto=format&fit=crop" alt="Compact courtyard pool" class="w-full h-full object-cover" />
+        </div>
+        <div class="p-5">
+          <div class="text-xs uppercase tracking-widest text-palm mb-1">Style</div>
+          <div class="font-display text-xl font-semibold text-ocean">Compact Courtyard</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Process timeline -->
+<section class="py-20 md:py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="text-center mb-14 md:mb-16">
+      <div class="text-palm text-xs uppercase tracking-[0.2em] mb-3">Our process</div>
+      <h2 class="font-display text-4xl md:text-5xl font-semibold text-ocean max-w-3xl mx-auto leading-tight">From "what if" to your first swim — in four clear steps.</h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-6">
+      <div class="relative">
+        <div class="step-num w-14 h-14 rounded-full flex items-center justify-center text-2xl mb-5">1</div>
+        <h3 class="font-display text-xl font-semibold text-ocean mb-2">Free Design Consult</h3>
+        <p class="text-ocean/70 text-sm leading-relaxed">Meet on-site or virtually. We walk your space, talk lifestyle, set budget.</p>
+      </div>
+      <div class="relative">
+        <div class="step-num w-14 h-14 rounded-full flex items-center justify-center text-2xl mb-5">2</div>
+        <h3 class="font-display text-xl font-semibold text-ocean mb-2">3D Rendering</h3>
+        <p class="text-ocean/70 text-sm leading-relaxed">Walk through your pool in 3D before a single shovel hits dirt.</p>
+      </div>
+      <div class="relative">
+        <div class="step-num w-14 h-14 rounded-full flex items-center justify-center text-2xl mb-5">3</div>
+        <h3 class="font-display text-xl font-semibold text-ocean mb-2">Build & Permits</h3>
+        <p class="text-ocean/70 text-sm leading-relaxed">We handle every permit, inspection, and trade. You watch it come to life.</p>
+      </div>
+      <div class="relative">
+        <div class="step-num w-14 h-14 rounded-full flex items-center justify-center text-2xl mb-5">4</div>
+        <h3 class="font-display text-xl font-semibold text-ocean mb-2">Handoff & 1-Year Care Plan</h3>
+        <p class="text-ocean/70 text-sm leading-relaxed">Startup, training, and a full year of support after your first swim.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Features grid -->
+<section class="py-20 md:py-28 bg-sand-soft">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="text-center mb-14">
+      <div class="text-palm text-xs uppercase tracking-[0.2em] mb-3">What we build</div>
+      <h2 class="font-display text-4xl md:text-5xl font-semibold text-ocean leading-tight max-w-3xl mx-auto">Everything that makes a backyard worth living in.</h2>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
+      <div class="bg-white rounded-2xl p-6 md:p-7 card-shadow">
+        <div class="w-12 h-12 rounded-xl bg-sand flex items-center justify-center mb-4 text-2xl">🌊</div>
+        <h3 class="font-display text-lg md:text-xl font-semibold text-ocean mb-1">Saltwater Systems</h3>
+        <p class="text-ocean/70 text-sm">Softer on skin, easier on maintenance.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 md:p-7 card-shadow">
+        <div class="w-12 h-12 rounded-xl bg-sand flex items-center justify-center mb-4 text-2xl">📱</div>
+        <h3 class="font-display text-lg md:text-xl font-semibold text-ocean mb-1">Automation</h3>
+        <p class="text-ocean/70 text-sm">Lights, pumps, heaters — controlled from your phone.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 md:p-7 card-shadow">
+        <div class="w-12 h-12 rounded-xl bg-sand flex items-center justify-center mb-4 text-2xl">♨️</div>
+        <h3 class="font-display text-lg md:text-xl font-semibold text-ocean mb-1">Spa Add-Ons</h3>
+        <p class="text-ocean/70 text-sm">Integrated spas with spillover and bench seating.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 md:p-7 card-shadow">
+        <div class="w-12 h-12 rounded-xl bg-sand flex items-center justify-center mb-4 text-2xl">🔥</div>
+        <h3 class="font-display text-lg md:text-xl font-semibold text-ocean mb-1">Outdoor Kitchens</h3>
+        <p class="text-ocean/70 text-sm">Grills, bars, pizza ovens — your second living room.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 md:p-7 card-shadow">
+        <div class="w-12 h-12 rounded-xl bg-sand flex items-center justify-center mb-4 text-2xl">💡</div>
+        <h3 class="font-display text-lg md:text-xl font-semibold text-ocean mb-1">Lighting</h3>
+        <p class="text-ocean/70 text-sm">Color-LED underwater and landscape lighting.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 md:p-7 card-shadow">
+        <div class="w-12 h-12 rounded-xl bg-sand flex items-center justify-center mb-4 text-2xl">☀️</div>
+        <h3 class="font-display text-lg md:text-xl font-semibold text-ocean mb-1">Sun Shelves & Deck Jets</h3>
+        <p class="text-ocean/70 text-sm">Tanning ledges, bubblers, and water features.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Financing strip -->
+<section class="bg-ocean text-white py-14 md:py-16">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+    <div>
+      <div class="text-sun text-xs uppercase tracking-[0.2em] mb-2">Pool financing</div>
+      <h2 class="font-display text-3xl md:text-4xl font-semibold leading-tight">From <span class="text-sun">$399/mo</span> — your dream pool, owned.</h2>
+      <p class="text-white/65 text-sm mt-2">OAC; estimate only. Final terms depend on credit and project scope.</p>
+    </div>
+    <a href="#consult" class="btn-sun px-7 py-4 rounded-full font-semibold whitespace-nowrap">Book a design consult</a>
+  </div>
+</section>
+
+<!-- Reviews -->
+<section class="py-20 md:py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="text-center mb-14">
+      <div class="text-palm text-xs uppercase tracking-[0.2em] mb-3">What Tampa Bay says</div>
+      <h2 class="font-display text-4xl md:text-5xl font-semibold text-ocean leading-tight">157+ reviews. 4.1 stars. 30+ years.</h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-5 md:gap-6">
+      <div class="bg-sand-soft rounded-2xl p-7 card-shadow">
+        <div class="text-sun text-lg mb-3">★★★★★</div>
+        <p class="text-ocean/85 leading-relaxed mb-5">"They listened. The 3D design walkthrough sold us — and the finished pool looks even better than the render. Crew was respectful and on time."</p>
+        <div class="border-t border-sand pt-4">
+          <div class="font-semibold text-ocean">Karen B. · Westchase</div>
+          <div class="text-xs text-palm uppercase tracking-widest mt-1">Verified Google Review</div>
+        </div>
+      </div>
+      <div class="bg-sand-soft rounded-2xl p-7 card-shadow">
+        <div class="text-sun text-lg mb-3">★★★★★</div>
+        <p class="text-ocean/85 leading-relaxed mb-5">"30 years in Tampa means something. They knew every permit hurdle in our HOA and just handled it. Saltwater spa-combo is gorgeous."</p>
+        <div class="border-t border-sand pt-4">
+          <div class="font-semibold text-ocean">Marcus T. · Carrollwood</div>
+          <div class="text-xs text-palm uppercase tracking-widest mt-1">Verified Google Review</div>
+        </div>
+      </div>
+      <div class="bg-sand-soft rounded-2xl p-7 card-shadow">
+        <div class="text-sun text-lg mb-3">★★★★★</div>
+        <p class="text-ocean/85 leading-relaxed mb-5">"Outdoor kitchen + lagoon pool turned our backyard into a vacation. Care plan after handoff is the cherry on top — they actually pick up the phone."</p>
+        <div class="border-t border-sand pt-4">
+          <div class="font-semibold text-ocean">Jennifer R. · Wesley Chapel</div>
+          <div class="text-xs text-palm uppercase tracking-widest mt-1">Verified Google Review</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Service area -->
+<section class="py-20 md:py-24 bg-sand-soft">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 text-center">
+    <div class="text-palm text-xs uppercase tracking-[0.2em] mb-3">Where we build</div>
+    <h2 class="font-display text-4xl md:text-5xl font-semibold text-ocean mb-8 leading-tight">Building across Tampa Bay.</h2>
+    <div class="flex flex-wrap justify-center gap-2 md:gap-3 max-w-4xl mx-auto">
+      <span class="pill px-4 py-2 rounded-full text-sm font-medium">Tampa</span>
+      <span class="pill px-4 py-2 rounded-full text-sm font-medium">Westchase</span>
+      <span class="pill px-4 py-2 rounded-full text-sm font-medium">Carrollwood</span>
+      <span class="pill px-4 py-2 rounded-full text-sm font-medium">Land O' Lakes</span>
+      <span class="pill px-4 py-2 rounded-full text-sm font-medium">Wesley Chapel</span>
+      <span class="pill px-4 py-2 rounded-full text-sm font-medium">Riverview</span>
+      <span class="pill px-4 py-2 rounded-full text-sm font-medium">Brandon</span>
+      <span class="pill px-4 py-2 rounded-full text-sm font-medium">Lutz</span>
+      <span class="pill px-4 py-2 rounded-full text-sm font-medium">Town 'N' Country</span>
+      <span class="pill px-4 py-2 rounded-full text-sm font-medium">South Tampa</span>
+    </div>
+  </div>
+</section>
+
+<!-- Consult form -->
+<section id="consult" class="py-20 md:py-28 bg-ocean text-white relative overflow-hidden">
+  <div class="absolute inset-0 opacity-15">
+    <img src="https://images.unsplash.com/photo-1564540583246-934409427776?w=1600&auto=format&fit=crop" alt="" class="w-full h-full object-cover" />
+  </div>
+  <div class="relative max-w-3xl mx-auto px-5 md:px-8">
+    <div class="text-center mb-10">
+      <div class="text-sun text-xs uppercase tracking-[0.2em] mb-3">Free design consult</div>
+      <h2 class="font-display text-4xl md:text-5xl font-semibold leading-tight mb-4">Let's design your backyard.</h2>
+      <p class="text-white/75 text-base md:text-lg">Tell us about your space. A Patio Pools design consultant will reach out within 1 business day — no pressure, no obligation.</p>
+    </div>
+
+    <form id="consult-form" class="bg-white rounded-2xl p-6 md:p-8 grid grid-cols-1 md:grid-cols-2 gap-4">
+      <div class="md:col-span-2">
+        <label class="block text-xs font-semibold uppercase tracking-widest text-palm mb-2">Full name</label>
+        <input type="text" required class="form-input" placeholder="Jane Doe" />
+      </div>
+      <div>
+        <label class="block text-xs font-semibold uppercase tracking-widest text-palm mb-2">Phone</label>
+        <input type="tel" required class="form-input" placeholder="(813) 555-0123" />
+      </div>
+      <div>
+        <label class="block text-xs font-semibold uppercase tracking-widest text-palm mb-2">Email</label>
+        <input type="email" required class="form-input" placeholder="you@email.com" />
+      </div>
+      <div>
+        <label class="block text-xs font-semibold uppercase tracking-widest text-palm mb-2">Project type</label>
+        <select required class="form-input">
+          <option value="">Select…</option>
+          <option>New build</option>
+          <option>Spa add</option>
+          <option>Remodel</option>
+          <option>Outdoor kitchen</option>
+          <option>Not sure</option>
+        </select>
+      </div>
+      <div>
+        <label class="block text-xs font-semibold uppercase tracking-widest text-palm mb-2">Budget range</label>
+        <select required class="form-input">
+          <option value="">Select…</option>
+          <option>$50–80k</option>
+          <option>$80–120k</option>
+          <option>$120–200k</option>
+          <option>$200k+</option>
+        </select>
+      </div>
+      <div class="md:col-span-2 mt-2">
+        <button type="submit" class="btn-sun w-full py-4 rounded-full font-semibold text-lg">Book a design consult</button>
+        <p class="text-center text-xs text-ocean/60 mt-3">We'll never share your info. 30+ years of pools, 0 spam.</p>
+      </div>
+    </form>
+
+    <div id="consult-success" class="hidden bg-white rounded-2xl p-8 md:p-10 text-center">
+      <div class="w-16 h-16 rounded-full bg-palm/15 flex items-center justify-center mx-auto mb-5">
+        <svg class="w-8 h-8 text-palm" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+      </div>
+      <h3 class="font-display text-2xl md:text-3xl font-semibold text-ocean mb-3">Thanks!</h3>
+      <p class="text-ocean/75 text-base md:text-lg">Your design consultant will reach out within 1 business day.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-ocean-deep text-white/80 py-12 md:py-14">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-10">
+    <div>
+      <div class="flex items-center gap-2 mb-4">
+        <div class="w-9 h-9 rounded-full bg-sun flex items-center justify-center">
+          <span class="text-ocean font-display font-bold text-lg">P</span>
+        </div>
+        <div class="font-display font-semibold text-white text-lg">Patio Pools, Inc.</div>
+      </div>
+      <p class="text-white/60 text-sm leading-relaxed">Tampa's custom pool builder since 1989. Designing and building inground pools, spas, and outdoor living spaces across Tampa Bay.</p>
+    </div>
+    <div>
+      <div class="text-xs uppercase tracking-widest text-sun mb-3">Contact</div>
+      <a href="tel:+18139620374" class="block hover:text-white mb-2">(813) 962-0374</a>
+      <div class="text-sm text-white/60">Tampa, Florida</div>
+      <div class="text-sm text-white/60">Mon–Fri · 8a–5p</div>
+    </div>
+    <div>
+      <div class="text-xs uppercase tracking-widest text-sun mb-3">Follow</div>
+      <div class="flex gap-3">
+        <a href="https://instagram.com/patio_pools" target="_blank" rel="noopener" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.07 1.25.07 1.65.07 4.85s0 3.6-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.25.07-1.65.07-4.85.07s-3.6 0-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.41-2.23C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.4 2.2 8.8 2.2 12 2.2zm0 5.3a4.5 4.5 0 100 9 4.5 4.5 0 000-9zm0 7.4a2.9 2.9 0 110-5.8 2.9 2.9 0 010 5.8zm5.7-7.6a1.05 1.05 0 11-2.1 0 1.05 1.05 0 012.1 0z"/></svg>
+        </a>
+        <a href="https://facebook.com/PatioPoolsTampa" target="_blank" rel="noopener" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12a10 10 0 10-11.6 9.9v-7H8v-2.9h2.4V9.8c0-2.4 1.4-3.7 3.6-3.7 1 0 2.1.2 2.1.2v2.3h-1.2c-1.2 0-1.5.7-1.5 1.5V12h2.6l-.4 2.9h-2.2v7A10 10 0 0022 12z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="max-w-7xl mx-auto px-5 md:px-8 mt-10 pt-6 border-t border-white/10 flex flex-col md:flex-row justify-between gap-3 text-xs text-white/45">
+    <div>© 2026 Patio Pools, Inc. · Licensed & insured · Tampa, FL</div>
+    <div>Concept redesign mockup — not the official Patio Pools site.</div>
+  </div>
+</footer>
+
+<!-- Mobile sticky CTA -->
+<div class="mobile-only mobile-cta fixed bottom-0 left-0 right-0 z-40 bg-white p-3 flex gap-2 border-t border-sand">
+  <a href="tel:+18139620374" class="flex-1 border-2 border-ocean text-ocean py-3 rounded-full font-semibold text-center text-sm">Call</a>
+  <a href="#consult" class="flex-[2] btn-sun py-3 rounded-full font-semibold text-center text-sm">Book a design consult</a>
+</div>
+
+<script>
+  document.getElementById('consult-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    document.getElementById('consult-form').classList.add('hidden');
+    document.getElementById('consult-success').classList.remove('hidden');
+    document.getElementById('consult-success').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+</script>
+
+</body>
+</html>
